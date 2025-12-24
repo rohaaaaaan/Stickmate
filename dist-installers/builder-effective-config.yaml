@@ -1,0 +1,13 @@
+directories:
+  output: dist-installers
+  buildResources: build
+appId: com.stickmate.app
+productName: Stickmate
+files:
+  - filter:
+      - dist/**/*
+      - dist-electron/**/*
+win:
+  target:
+    - portable
+electronVersion: 39.2.7
